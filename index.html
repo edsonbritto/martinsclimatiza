@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manutenção profissional de ar condicionado em Rio Preto e região. Preventiva, corretiva, limpeza e reparo de ar-condicionado com garantia estendida 24h.">
+    <meta name="keywords" content="manutenção ar condicionado Rio Preto, limpeza AR, reparo ar condicionado, manutenção preventiva, Guapiaçu, Mirassol">
+    <title>Manutenção de Ar Condicionado Rio Preto | Martins Climatiza</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #003d82;
+            --primary-light: #0052b3;
+            --primary-dark: #001f4d;
+            --accent-color: #00a8e8;
+            --accent-dark: #0088c4;
+            --text-primary: #1a1a1a;
+            --text-secondary: #666;
+            --bg-light: #f8f9fa;
+            --bg-white: #ffffff;
+            --border-color: #e0e0e0;
+            --success: #27ae60;
+            --warning: #f39c12;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background-color: #fff;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-color) 100%);
+            color: white;
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        header.scrolled {
+            padding: 10px 0;
+            box-shadow: 0 6px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-color);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            padding: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .mobile-menu-toggle:active {
+            transform: scale(0.95);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 180px 20px 120px;
+            text-align: center;
+            margin-top: 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><defs><pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="1" fill="rgba(255,255,255,0.05)"/></pattern></defs><rect width="1200" height="600" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 54px;
+            margin-bottom: 20px;
+            font-weight: 700;
+            animation: slideInDown 0.8s ease;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0.95;
+            animation: slideInUp 0.8s ease 0.2s both;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: slideInUp 0.8s ease 0.4s both;
+        }
+
+        @keyframes slideInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .btn {
+            padding: 16px 40px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .btn-primary {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 107, 53, 0.3);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary-color);
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: transparent;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 255, 255, 0.3);
+        }
+
+        /* Services Section */
+        .services {
+            padding: 100px 20px;
+            background: var(--bg-light);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 42px;
+            margin-bottom: 20px;
+            color: var(--text-primary);
+            font-weight: 700;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 16px;
+            color: var(--text-secondary);
+            margin-bottom: 50px;
+            font-weight: 500;
+        }
+
+        .underline {
+            width: 80px;
+            height: 4px;
+            background: var(--accent-color);
+            margin: 15px auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            border-top: 4px solid transparent;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--accent-color);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            font-size: 54px;
+            margin-bottom: 20px;
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover .service-icon {
+            transform: scale(1.2) rotate(10deg);
+        }
+
+        .service-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .service-card p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            padding: 100px 20px;
+            background: white;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .benefit-item {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .benefit-item:hover {
+            background: var(--bg-light);
+            transform: translateX(10px);
+        }
+
+        .benefit-icon {
+            font-size: 40px;
+            min-width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+            border-radius: 50%;
+            color: white;
+            flex-shrink: 0;
+            box-shadow: 0 4px 15px rgba(0, 102, 204, 0.2);
+        }
+
+        .benefit-content h4 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .benefit-content p {
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+
+        /* Why Choose Us */
+        .why-choose {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 100px 20px;
+        }
+
+        .why-choose .section-title {
+            color: white;
+        }
+
+        .why-choose .underline {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .features-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .feature:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-5px);
+        }
+
+        .feature-check {
+            color: var(--accent-color);
+            font-size: 32px;
+            font-weight: bold;
+            min-width: 40px;
+        }
+
+        .feature h4 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .feature p {
+            font-size: 14px;
+            opacity: 0.95;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 100px 20px;
+            background: var(--bg-light);
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            max-width: 1100px;
+            margin: 0 auto;
+            align-items: start;
+            margin-top: 50px;
+        }
+
+        .contact-info h3 {
+            font-size: 28px;
+            margin-bottom: 40px;
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+
+        .contact-item {
+            margin-bottom: 30px;
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent-color);
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transform: translateX(5px);
+        }
+
+        .contact-icon {
+            font-size: 28px;
+            color: var(--accent-color);
+            min-width: 40px;
+        }
+
+        .contact-item h4 {
+            font-size: 16px;
+            margin-bottom: 5px;
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .contact-item p {
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        /* Form */
+        .contact-form {
+            background: white;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-form h3 {
+            font-size: 28px;
+            margin-bottom: 30px;
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--text-primary);
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid var(--border-color);
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            background: white;
+            color: var(--text-primary);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 4px rgba(0, 102, 204, 0.1);
+            background: white;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 130px;
+        }
+
+        .form-error {
+            border-color: #e74c3c !important;
+        }
+
+        .error-message {
+            color: #e74c3c;
+            font-size: 12px;
+            margin-top: 5px;
+            display: none;
+        }
+
+        .error-message.show {
+            display: block;
+        }
+
+        .form-submit {
+            background: var(--accent-color);
+            color: white;
+            padding: 16px 40px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .form-submit:hover {
+            background: var(--accent-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(255, 107, 53, 0.3);
+        }
+
+        .form-submit.loading {
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+
+        .spinner {
+            display: inline-block;
+            width: 14px;
+            height: 14px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-top-color: white;
+            border-radius: 50%;
+            animation: spin 0.6s linear infinite;
+            margin-right: 8px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Success Message */
+        .success-message {
+            background: var(--success);
+            color: white;
+            padding: 16px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            display: none;
+            animation: slideInUp 0.3s ease;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 50px 20px 20px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h4 {
+            font-size: 16px;
+            margin-bottom: 20px;
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-section a {
+            color: #999;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: var(--accent-color);
+        }
+
+        .footer-divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, #25d366 0%, #20ba61 100%);
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+            z-index: 999;
+            text-decoration: none;
+            gap: 10px;
+            padding: 14px 20px;
+            font-weight: 600;
+            color: white;
+            font-size: 15px;
+            min-width: fit-content;
+            animation: pulse 2s infinite;
+            border: none;
+        }
+
+        .whatsapp-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(37, 211, 102, 0.5);
+            padding: 14px 25px;
+        }
+
+        .whatsapp-icon {
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+            }
+            50% {
+                box-shadow: 0 8px 35px rgba(37, 211, 102, 0.6);
+            }
+        }
+
+        /* Scroll to Top */
+        .scroll-to-top {
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background: var(--primary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0, 102, 204, 0.3);
+            transition: all 0.3s ease;
+            opacity: 0;
+            visibility: hidden;
+            z-index: 998;
+        }
+
+        .scroll-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-to-top:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 102, 204, 0.4);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                display: none;
+            }
+
+            .mobile-menu-toggle {
+                display: block;
+            }
+
+            .hero {
+                padding: 120px 20px 80px;
+                margin-top: 50px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .btn {
+                width: 100%;
+                padding: 14px 20px;
+                font-size: 15px;
+            }
+
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 28px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .service-card {
+                padding: 25px;
+            }
+
+            .contact-form {
+                padding: 25px 20px;
+            }
+
+            .contact-form h3 {
+                font-size: 22px;
+            }
+
+            /* Premium section mobile */
+            div[style*="max-width: 900px"] {
+                padding: 20px !important;
+            }
+
+            /* Títulos em divs */
+            div[style*="font-size: 42px"] {
+                font-size: 28px !important;
+            }
+
+            /* Paragrafos em divs */
+            div[style*="font-size: 18px; margin-bottom: 50px"] {
+                font-size: 15px !important;
+            }
+
+            /* Cards da seção premium */
+            div[style*="padding: 25px; border-radius: 12px"] {
+                padding: 20px !important;
+            }
+
+            div[style*="font-size: 36px; margin-bottom: 12px"] {
+                font-size: 28px !important;
+            }
+
+            /* Footer */
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .whatsapp-button {
+                padding: 12px 15px !important;
+                font-size: 13px !important;
+                bottom: 15px !important;
+                right: 15px !important;
+            }
+
+            /* CTA Bar mobile */
+            div[style*="padding: 12px 20px"] {
+                padding: 8px 10px !important;
+                font-size: 13px !important;
+            }
+
+            /* Logo responsivo */
+            .logo {
+                font-size: 18px;
+            }
+
+            .logo img {
+                height: 35px;
+                width: auto;
+            }
+
+            /* Header responsivo */
+            header {
+                padding: 10px 0 !important;
+            }
+
+            .header-content {
+                padding: 10px 0 !important;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 26px !important;
+                margin-bottom: 15px !important;
+            }
+
+            .hero p {
+                font-size: 14px !important;
+                margin-bottom: 25px !important;
+            }
+
+            .hero {
+                padding: 100px 15px 60px !important;
+                margin-top: 45px !important;
+            }
+
+            .section-title {
+                font-size: 24px !important;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr !important;
+            }
+
+            .service-card {
+                padding: 20px !important;
+            }
+
+            .service-icon {
+                font-size: 32px !important;
+            }
+
+            .btn {
+                font-size: 13px;
+                padding: 12px 18px;
+                width: 100%;
+            }
+
+            .contact-form {
+                padding: 20px 15px !important;
+            }
+
+            .contact-form h3 {
+                font-size: 20px !important;
+            }
+
+            .form-group input,
+            .form-group textarea {
+                padding: 12px;
+                font-size: 16px;
+            }
+
+            .form-group label {
+                font-size: 13px;
+            }
+
+            /* Premium section small */
+            div[style*="font-size: 42px"] {
+                font-size: 24px !important;
+            }
+
+            div[style*="font-size: 18px"] {
+                font-size: 14px !important;
+            }
+
+            div[style*="font-size: 36px"] {
+                font-size: 28px !important;
+            }
+
+            div[style*="font-size: 16px; margin-bottom: 8px"] {
+                font-size: 14px !important;
+            }
+
+            div[style*="font-size: 14px; opacity"] {
+                font-size: 12px !important;
+            }
+
+            .whatsapp-button {
+                padding: 10px 12px !important;
+                font-size: 12px !important;
+                bottom: 12px !important;
+                right: 12px !important;
+            }
+
+            .logo {
+                font-size: 16px !important;
+            }
+
+            /* Grid cards responsivo */
+            div[style*="display: grid; grid-template-columns: repeat"] {
+                grid-template-columns: 1fr !important;
+                gap: 15px !important;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr !important;
+                gap: 20px !important;
+            }
+        }
+
+        /* Tablet especial (769px a 1024px) */
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+            /* Premium cards em duas colunas */
+            div[style*="display: grid; grid-template-columns: repeat(auto-fit"] {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+        }
+
+        /* Loading Animation */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.6s ease forwards;
+        }
+    </style>
+</head>
+<body>
+    <!-- CTA Bar -->
+    <div style="background: linear-gradient(90deg, var(--accent-color) 0%, #0099d8 100%); color: white; padding: 12px 20px; text-align: center; font-weight: 600; font-size: 15px; position: relative; z-index: 1001;">
+        🎉 DESCONTO ESPECIAL: 10% OFF em manutenção de AR condicionado! Ligue agora: <a href="tel:17996046597" style="color: white; font-weight: 700; text-decoration: underline; margin-left: 5px;">(17) 99604-6597</a>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 200 200" style="margin-right: 5px;">
+                        <defs>
+                            <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#00a8e8;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#003d82;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Snowflake -->
+                        <g fill="url(#logoGrad)">
+                            <path d="M 100 20 L 110 50 L 100 40 L 90 50 Z"/>
+                            <path d="M 100 20 L 115 35 L 107 42 L 120 45 Z"/>
+                            <path d="M 100 20 L 85 35 L 93 42 L 80 45 Z"/>
+                        </g>
+                        <!-- Wave -->
+                        <path d="M 60 120 Q 80 100 100 120 Q 120 140 140 120" stroke="url(#logoGrad)" stroke-width="8" fill="none" stroke-linecap="round"/>
+                        <!-- Circle -->
+                        <circle cx="100" cy="100" r="60" fill="none" stroke="url(#logoGrad)" stroke-width="6" opacity="0.3"/>
+                    </svg>
+                    <span>Martins Climatiza</span>
+                </div>
+                <nav id="nav">
+                    <a href="#servicos" class="nav-link">Serviços</a>
+                    <a href="#beneficios" class="nav-link">Benefícios</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                </nav>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Manutenção Profissional de Ar Condicionado</h1>
+                <p>Especialistas em manutenção preventiva e corretiva de ar-condicionados em Rio Preto e região. Eficiência, durabilidade e conforto garantidos 24h</p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/5517996046597?text=Olá! Preciso de manutenção para meu ar condicionado" target="_blank" class="btn btn-primary" style="gap: 10px; display: inline-flex; align-items: center;">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                        <span>Solicitar Manutenção</span>
+                    </a>
+                    <button class="btn btn-secondary" onclick="smoothScroll('#servicos')">Conheça Serviços</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+            <div class="underline"></div>
+            <p class="section-subtitle">Soluções completas em climatização para sua comodidade</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Instalação de AR</h3>
+                    <p>Instalação completa de ar-condicionados split, janela e central, com projetos personalizados para sua necessidade.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧹</div>
+                    <h3>Manutenção Preventiva</h3>
+                    <p>Limpeza, revisão e manutenção periódica para garantir o melhor desempenho e durabilidade do seu equipamento.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔨</div>
+                    <h3>Reparo e Manutenção</h3>
+                    <p>Diagnóstico e reparo rápido de problemas técnicos, com peças originais e garantia de serviço.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">♻️</div>
+                    <h3>Recarga de Gás</h3>
+                    <p>Recarga e reposição de gás refrigerante com equipamentos certificados e profissionais qualificados.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔄</div>
+                    <h3>Substituição de Equipamentos</h3>
+                    <p>Troca e reinstalação de ar-condicionados com descarte adequado do equipamento antigo.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📞</div>
+                    <h3>Suporte 24h</h3>
+                    <p>Atendimento emergencial disponível a qualquer hora para resolver seus problemas rapidamente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Highlight Section -->
+    <section style="background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-color) 50%, var(--accent-color) 100%); padding: 100px 20px; position: relative; overflow: hidden;">
+        <div style="position: absolute; top: -50px; right: -50px; width: 300px; height: 300px; background: rgba(255,255,255,0.05); border-radius: 50%; z-index: 1;"></div>
+        <div style="position: absolute; bottom: -80px; left: -80px; width: 400px; height: 400px; background: rgba(255,255,255,0.03); border-radius: 50%; z-index: 1;"></div>
+        
+        <div class="container" style="position: relative; z-index: 2;">
+            <div style="max-width: 900px; margin: 0 auto; color: white; text-align: center;">
+                <div style="font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 20px; opacity: 0.9;">Especialistas em Manutenção de Ar Condicionado</div>
+                <h2 style="font-size: 42px; font-weight: 700; margin-bottom: 30px; line-height: 1.2;">Mantenha seu Ar Condicionado Funcionando Perfeitamente</h2>
+                <p style="font-size: 18px; margin-bottom: 50px; opacity: 0.95; line-height: 1.8; max-width: 700px; margin-left: auto; margin-right: auto;">Somos especialistas em manutenção preventiva e corretiva de ar condicionado, garantindo máxima eficiência energética, durabilidade dos equipamentos e seu conforto térmico o ano todo.</p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin-top: 50px;">
+                    <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 12px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
+                        <div style="font-size: 36px; margin-bottom: 12px;">🔧</div>
+                        <div style="font-weight: 600; font-size: 16px; margin-bottom: 8px;">Manutenção Preventiva</div>
+                        <div style="font-size: 14px; opacity: 0.9;">Limpeza de filtros, compressor e evaporadora</div>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 12px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
+                        <div style="font-size: 36px; margin-bottom: 12px;">🔩</div>
+                        <div style="font-weight: 600; font-size: 16px; margin-bottom: 8px;">Manutenção Corretiva</div>
+                        <div style="font-size: 14px; opacity: 0.9;">Reparo de vazamentos, gases refrigerantes</div>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 12px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
+                        <div style="font-size: 36px; margin-bottom: 12px;">💨</div>
+                        <div style="font-weight: 600; font-size: 16px; margin-bottom: 8px;">Eficiência Energética</div>
+                        <div style="font-size: 14px; opacity: 0.9;">Redução de consumo de energia em até 30%</div>
+                    </div>
+                </div>
+                
+                <a href="https://wa.me/5517996046597?text=Olá! Preciso de manutenção para meu ar condicionado" target="_blank" style="display: inline-block; margin-top: 50px; background: white; color: var(--primary-color); padding: 16px 45px; border-radius: 50px; font-weight: 700; text-decoration: none; transition: all 0.3s ease; box-shadow: 0 10px 30px rgba(0,0,0,0.2); font-size: 16px;">
+                    Solicitar Manutenção Agora
+                </a>
+            </div>
+        </div>
+    </section>
+    <section style="background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%); color: white; padding: 60px 20px; text-align: center;">
+        <div class="container">
+            <h2 style="font-size: 36px; margin-bottom: 20px; font-weight: 700;">Pronto para Ter Ar Fresco?</h2>
+            <p style="font-size: 18px; margin-bottom: 40px; opacity: 0.95; max-width: 600px; margin-left: auto; margin-right: auto;">Contate nossa equipe agora e receba um orçamento gratuito sem compromisso. Estamos prontos para levar conforto térmico até você!</p>
+            <a href="https://wa.me/5517996046597?text=Olá! Gostaria de solicitar um orçamento para Martins Climatiza" target="_blank" class="btn btn-primary" style="gap: 10px; display: inline-flex; align-items: center; font-size: 18px; padding: 18px 45px;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+                <span>Solicitar Orçamento Agora</span>
+            </a>
+        </div>
+    </section>
+    <section id="beneficios" class="benefits">
+        <div class="container">
+            <h2 class="section-title">Por Que Escolher a Martins Climatiza?</h2>
+            <div class="underline"></div>
+            <p class="section-subtitle">Conheça nossos diferenciais no mercado</p>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div class="benefit-content">
+                        <h4>Profissionais Certificados</h4>
+                        <p>Equipe treinada e certificada pela ABNT com experiência comprovada no mercado.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">⭐</div>
+                    <div class="benefit-content">
+                        <h4>Garantia Total</h4>
+                        <p>Garantia em todos os serviços prestados e equipamentos instalados.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">💰</div>
+                    <div class="benefit-content">
+                        <h4>Preços Competitivos</h4>
+                        <p>Orçamentos transparentes e sem custos ocultos, com opções de parcelamento.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">⚡</div>
+                    <div class="benefit-content">
+                        <h4>Serviço Rápido</h4>
+                        <p>Instalação ágil com prazo garantido e mínimo incômodo para você.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🌍</div>
+                    <div class="benefit-content">
+                        <h4>Sustentabilidade</h4>
+                        <p>Equipamentos econômicos com tecnologia eco-friendly que reduz consumo energético.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🛡️</div>
+                    <div class="benefit-content">
+                        <h4>Segurança</h4>
+                        <p>Todos os trabalhos seguem normas de segurança e compliance regulatório.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Excelência em Climatização</h2>
+            <div class="underline"></div>
+            <p class="section-subtitle">Razões para confiar em nossos serviços</p>
+            <div class="features-list">
+                <div class="feature">
+                    <div class="feature-check">✓</div>
+                    <div>
+                        <h4>10+ Anos de Experiência</h4>
+                        <p>Atuando no mercado com histórico de clientes satisfeitos e projetos bem-sucedidos</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature-check">✓</div>
+                    <div>
+                        <h4>Marcas Confiáveis</h4>
+                        <p>Parceria com as melhores marcas do mercado para garantir qualidade</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature-check">✓</div>
+                    <div>
+                        <h4>Tecnologia Moderna</h4>
+                        <p>Equipamentos de última geração e máxima eficiência energética</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature-check">✓</div>
+                    <div>
+                        <h4>Atendimento Personalizado</h4>
+                        <p>Soluções customizadas para cada cliente e suas necessidades específicas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coverage Area Section -->
+    <section style="background: var(--bg-light); padding: 80px 20px;">
+        <div class="container">
+            <h2 class="section-title">Área de Atendimento</h2>
+            <div class="underline"></div>
+            <p class="section-subtitle">Cobrimos São José do Rio Preto e toda região com excelência</p>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; margin-top: 50px;">
+                <div style="background: white; padding: 30px; border-radius: 10px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.08); border-top: 4px solid var(--primary-color);">
+                    <div style="font-size: 28px; margin-bottom: 15px;">🏙️</div>
+                    <h3 style="color: var(--primary-color); font-weight: 600; margin-bottom: 10px;">Rio Preto</h3>
+                    <p style="color: var(--text-secondary); font-size: 14px;">São José do Rio Preto<br>Cidade principal com cobertura total</p>
+                </div>
+
+                <div style="background: white; padding: 30px; border-radius: 10px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.08); border-top: 4px solid var(--accent-color);">
+                    <div style="font-size: 28px; margin-bottom: 15px;">🏘️</div>
+                    <h3 style="color: var(--accent-color); font-weight: 600; margin-bottom: 10px;">Cidades Próximas</h3>
+                    <p style="color: var(--text-secondary); font-size: 14px;">Guapiaçu, Mirassol, Tanabi,<br>Jaci, Ubarana, Bady Bassit</p>
+                </div>
+
+                <div style="background: white; padding: 30px; border-radius: 10px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.08); border-top: 4px solid var(--accent-color);">
+                    <div style="font-size: 28px; margin-bottom: 15px;">📍</div>
+                    <h3 style="color: var(--accent-color); font-weight: 600; margin-bottom: 10px;">Região Ampliada</h3>
+                    <p style="color: var(--text-secondary); font-size: 14px;">Consulte-nos para cidades<br>fora da área padrão</p>
+                </div>
+            </div>
+
+            <div style="background: linear-gradient(135deg, rgba(0, 102, 204, 0.05) 0%, rgba(255, 107, 53, 0.05) 100%); border: 2px solid var(--primary-color); border-radius: 10px; padding: 30px; margin-top: 50px; text-align: center;">
+                <p style="color: var(--text-primary); font-size: 16px; margin-bottom: 20px;">
+                    ⚡ <strong>Atendimento rápido e eficiente em toda região!</strong> Enviamos nossos técnicos com prazo garantido para sua localidade.
+                </p>
+                <a href="https://wa.me/5517996046597?text=Olá! Gostaria de saber se vocês atendem minha região" target="_blank" class="btn btn-primary" style="gap: 10px; display: inline-flex; align-items: center;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                    <span>Confirmar Atendimento</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="underline"></div>
+            <p class="section-subtitle">Solicite seu orçamento gratuito agora mesmo</p>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Fale Conosco</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>WhatsApp & Telefone</h4>
+                            <p><a href="https://wa.me/5517996046597" target="_blank" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">(17) 99604-6597</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contato@martinsclimatiza.com.br</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Área de Atendimento</h4>
+                            <p><strong>São José do Rio Preto</strong> e região<br>
+                            Incluindo: Guapiaçu, Mirassol, Tanabi,<br>
+                            Jaci, Ubarana, Bady Bassit e cidades vizinhas</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="contact-form">
+                    <div class="success-message" id="successMessage">
+                        ✓ Mensagem enviada com sucesso! Entraremos em contato em breve.
+                    </div>
+                    <h3>Solicitar Orçamento</h3>
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo *</label>
+                            <input type="text" id="nome" name="nome" required>
+                            <span class="error-message" id="error-nome">Por favor, insira seu nome</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="error-email">Por favor, insira um email válido</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefone">Telefone/WhatsApp *</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(17) 99999-9999" required>
+                            <span class="error-message" id="error-telefone">Por favor, insira um telefone válido</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="servico">Tipo de Serviço *</label>
+                            <select id="servico" name="servico" required>
+                                <option value="">Selecione um serviço</option>
+                                <option value="Instalação">Instalação de Novo Equipamento</option>
+                                <option value="Manutenção">Manutenção Preventiva</option>
+                                <option value="Reparo">Reparo e Manutenção</option>
+                                <option value="Recarga">Recarga de Gás</option>
+                                <option value="Substituição">Substituição de Equipamento</option>
+                                <option value="Outro">Outro Serviço</option>
+                            </select>
+                            <span class="error-message" id="error-servico">Por favor, selecione um serviço</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Descrição da Necessidade</label>
+                            <textarea id="mensagem" name="mensagem" placeholder="Descreva suas necessidades..."></textarea>
+                        </div>
+                        <button type="submit" class="form-submit" id="submitBtn" style="background: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-dark) 100%); font-size: 17px;">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline; margin-right: 8px;">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                            Enviar para WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#servicos">Instalação de AR</a></li>
+                        <li><a href="#servicos">Manutenção Preventiva</a></li>
+                        <li><a href="#servicos">Reparo e Manutenção</a></li>
+                        <li><a href="#servicos">Recarga de Gás</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#beneficios">Sobre Nós</a></li>
+                        <li><a href="#servicos">Nossos Serviços</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li><a href="https://wa.me/5517996046597" target="_blank">WhatsApp: (17) 99604-6597</a></li>
+                        <li><a href="mailto:contato@martinsclimatiza.com.br">Email: contato@martinsclimatiza.com.br</a></li>
+                        <li>São José do Rio Preto - SP</li>
+                        <li style="font-size: 13px; margin-top: 8px;">Atendimento também em: Guapiaçu, Mirassol,<br>Tanabi, Jaci, Ubarana e região</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Martins Climatiza. Todos os direitos reservados. | Climatização com Excelência | Desenvolvido com ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/5517996046597?text=Olá! Gostaria de solicitar um orçamento para Martins Climatiza" target="_blank" class="whatsapp-button" title="Abrir WhatsApp">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+        <span>Chat WhatsApp</span>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop"></button>
+
+    <script>
+        // Header Scroll Effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth Scroll
+        function smoothScroll(target) {
+            const element = document.querySelector(target);
+            if (element) {
+                element.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+
+        // Mobile Menu
+        const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+        const nav = document.getElementById('nav');
+        if (mobileMenuToggle) {
+            mobileMenuToggle.addEventListener('click', () => {
+                nav.classList.toggle('active');
+            });
+            
+            // Fechar menu ao clicar em um link
+            const navLinks = nav.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    nav.classList.remove('active');
+                });
+            });
+        }
+
+        // Fechar menu ao clicar fora
+        document.addEventListener('click', (e) => {
+            if (nav && !nav.contains(e.target) && !mobileMenuToggle.contains(e.target)) {
+                nav.classList.remove('active');
+            }
+        });
+
+        // Form Validation
+        function validateEmail(email) {
+            const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return re.test(email);
+        }
+
+        function validatePhone(phone) {
+            const re = /^[\d\s\-\+\(\)]{10,}$/;
+            return re.test(phone.replace(/\s/g, ''));
+        }
+
+        // Form Submit Handler
+        async function handleFormSubmit(event) {
+            event.preventDefault();
+
+            const nome = document.getElementById('nome').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const telefone = document.getElementById('telefone').value.trim();
+            const servico = document.getElementById('servico').value;
+            const mensagem = document.getElementById('mensagem').value.trim();
+            const submitBtn = document.getElementById('submitBtn');
+
+            let isValid = true;
+
+            // Validação
+            if (!nome) {
+                document.getElementById('nome').classList.add('form-error');
+                document.getElementById('error-nome').classList.add('show');
+                isValid = false;
+            } else {
+                document.getElementById('nome').classList.remove('form-error');
+                document.getElementById('error-nome').classList.remove('show');
+            }
+
+            if (!validateEmail(email)) {
+                document.getElementById('email').classList.add('form-error');
+                document.getElementById('error-email').classList.add('show');
+                isValid = false;
+            } else {
+                document.getElementById('email').classList.remove('form-error');
+                document.getElementById('error-email').classList.remove('show');
+            }
+
+            if (!validatePhone(telefone)) {
+                document.getElementById('telefone').classList.add('form-error');
+                document.getElementById('error-telefone').classList.add('show');
+                isValid = false;
+            } else {
+                document.getElementById('telefone').classList.remove('form-error');
+                document.getElementById('error-telefone').classList.remove('show');
+            }
+
+            if (!servico) {
+                document.getElementById('servico').classList.add('form-error');
+                document.getElementById('error-servico').classList.add('show');
+                isValid = false;
+            } else {
+                document.getElementById('servico').classList.remove('form-error');
+                document.getElementById('error-servico').classList.remove('show');
+            }
+
+            if (!isValid) return;
+
+            // Enviar para WhatsApp
+            const whatsappMessage = `*Novo Orçamento Solicitado*\n\n*Nome:* ${nome}\n*Email:* ${email}\n*Telefone:* ${telefone}\n*Serviço:* ${servico}\n*Mensagem:* ${mensagem || 'Sem mensagem adicional'}`;
+            
+            const whatsappUrl = `https://wa.me/5517996046597?text=${encodeURIComponent(whatsappMessage)}`;
+
+            // Mostrar carregando
+            submitBtn.classList.add('loading');
+            submitBtn.innerHTML = '<span class="spinner"></span>Enviando...';
+
+            // Simular envio e mostrar sucesso
+            setTimeout(() => {
+                document.getElementById('successMessage').classList.add('show');
+                document.getElementById('contactForm').reset();
+                submitBtn.classList.remove('loading');
+                submitBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline; margin-right: 8px;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg> Enviar para WhatsApp';
+
+                // Abrir WhatsApp
+                window.open(whatsappUrl, '_blank');
+
+                // Esconder mensagem de sucesso após 5 segundos
+                setTimeout(() => {
+                    document.getElementById('successMessage').classList.remove('show');
+                }, 5000);
+            }, 1000);
+        }
+
+        // Scroll to Top Button
+        const scrollToTopBtn = document.getElementById('scrollToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                scrollToTopBtn.classList.add('visible');
+            } else {
+                scrollToTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        scrollToTopBtn.innerHTML = '↑';
+
+        // Intersection Observer para animações ao entrar na view
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card, .benefit-item, .feature').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Masking do telefone
+        document.getElementById('telefone').addEventListener('input', (e) => {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length > 11) value = value.slice(0, 11);
+            if (value.length >= 6) {
+                value = `(${value.slice(0, 2)}) ${value.slice(2, 7)}-${value.slice(7)}`;
+            } else if (value.length >= 2) {
+                value = `(${value.slice(0, 2)}) ${value.slice(2)}`;
+            }
+            e.target.value = value;
+        });
+
+        // Ativar links do menu
+        document.querySelectorAll('a.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                if (nav.style.display === 'flex') {
+                    nav.style.display = 'none';
+                }
+            });
+        });
+
+        console.log('✓ Landing Page Martins Climatiza carregada com sucesso!');
+    </script>
+</body>
+</html>
