@@ -28,6 +28,91 @@
             --warning: #f39c12;
         }
 
+        /* ===== Brands Carousel ===== */
+        .brands-section {
+            padding: 80px 0 60px;
+            background: var(--bg-white);
+            overflow: hidden;
+        }
+        .brands-carousel {
+            margin-top: 40px;
+            overflow: hidden;
+            position: relative;
+            -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+                    mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+        }
+        .brands-track {
+            display: flex;
+            gap: 50px;
+            width: max-content;
+            animation: brandScroll 45s linear infinite;
+            will-change: transform;
+        }
+        .brands-carousel:hover .brands-track {
+            animation-play-state: paused;
+        }
+        @keyframes brandScroll {
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
+        }
+        .brand-item {
+            flex: 0 0 auto;
+            width: 180px;
+            height: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 18px 24px;
+            filter: grayscale(100%);
+            opacity: 0.7;
+            transition: filter 0.4s ease, opacity 0.4s ease, transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        .brand-item:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+            transform: translateY(-4px);
+            box-shadow: 0 10px 24px rgba(0, 61, 130, 0.12);
+        }
+        .brand-logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+            user-select: none;
+        }
+        /* Each brand with its signature color */
+        .brand-samsung    { color: #1428A0; font-weight: 700; letter-spacing: 2px; }
+        .brand-lg         { color: #A50034; font-weight: 800; font-size: 2rem; letter-spacing: 3px; }
+        .brand-daikin     { color: #0066B3; font-weight: 700; letter-spacing: 2px; }
+        .brand-fujitsu    { color: #E60012; font-weight: 700; letter-spacing: 2px; }
+        .brand-midea      { color: #E60012; font-weight: 700; font-style: italic; font-size: 1.7rem; }
+        .brand-electrolux { color: #041E42; font-weight: 600; font-size: 1.3rem; }
+        .brand-consul     { color: #D71921; font-weight: 700; font-size: 1.6rem; }
+        .brand-philco     { color: #004B87; font-weight: 800; letter-spacing: 3px; }
+        .brand-gree       { color: #D71921; font-weight: 800; letter-spacing: 2px; }
+        .brand-komeco     { color: #0066B3; font-weight: 700; font-size: 1.5rem; }
+        .brand-elgin      { color: #003D82; font-weight: 700; font-style: italic; font-size: 1.7rem; }
+        .brand-springer   { color: #0A3D91; font-weight: 700; font-size: 1.4rem; }
+        .brand-hitachi    { color: #E60012; font-weight: 700; letter-spacing: 2px; }
+        .brand-panasonic  { color: #0F4C8A; font-weight: 700; font-size: 1.5rem; }
+        .brand-tcl        { color: #000000; font-weight: 900; letter-spacing: 3px; font-size: 1.8rem; }
+        .brand-york       { color: #00529B; font-weight: 800; letter-spacing: 3px; }
+        @media (max-width: 768px) {
+            .brands-section { padding: 60px 0 40px; }
+            .brand-item { width: 140px; height: 75px; padding: 12px 18px; }
+            .brand-logo { font-size: 1.2rem; }
+            .brand-lg { font-size: 1.6rem; }
+            .brand-tcl { font-size: 1.4rem; }
+            .brand-midea, .brand-consul, .brand-elgin, .brand-philco { font-size: 1.3rem; }
+            .brands-track { gap: 30px; animation-duration: 35s; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .brands-track { animation: none; }
+        }
+
         html {
             scroll-behavior: smooth;
         }
@@ -1253,6 +1338,53 @@
                         <p>Todos os trabalhos seguem normas de segurança e compliance regulatório.</p>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Carousel -->
+    <section class="brands-section">
+        <div class="container">
+            <h2 class="section-title">Atendemos Todas as Marcas</h2>
+            <div class="underline"></div>
+            <p class="section-subtitle">Técnicos especializados em todas as marcas do mercado</p>
+        </div>
+        <div class="brands-carousel">
+            <div class="brands-track">
+                <!-- First set -->
+                <div class="brand-item"><span class="brand-logo brand-samsung">SAMSUNG</span></div>
+                <div class="brand-item"><span class="brand-logo brand-lg">LG</span></div>
+                <div class="brand-item"><span class="brand-logo brand-daikin">DAIKIN</span></div>
+                <div class="brand-item"><span class="brand-logo brand-fujitsu">FUJITSU</span></div>
+                <div class="brand-item"><span class="brand-logo brand-midea">Midea</span></div>
+                <div class="brand-item"><span class="brand-logo brand-electrolux">Electrolux</span></div>
+                <div class="brand-item"><span class="brand-logo brand-consul">Consul</span></div>
+                <div class="brand-item"><span class="brand-logo brand-philco">PHILCO</span></div>
+                <div class="brand-item"><span class="brand-logo brand-gree">GREE</span></div>
+                <div class="brand-item"><span class="brand-logo brand-komeco">Komeco</span></div>
+                <div class="brand-item"><span class="brand-logo brand-elgin">Elgin</span></div>
+                <div class="brand-item"><span class="brand-logo brand-springer">Springer</span></div>
+                <div class="brand-item"><span class="brand-logo brand-hitachi">HITACHI</span></div>
+                <div class="brand-item"><span class="brand-logo brand-panasonic">Panasonic</span></div>
+                <div class="brand-item"><span class="brand-logo brand-tcl">TCL</span></div>
+                <div class="brand-item"><span class="brand-logo brand-york">YORK</span></div>
+                <!-- Duplicated set for infinite loop -->
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-samsung">SAMSUNG</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-lg">LG</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-daikin">DAIKIN</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-fujitsu">FUJITSU</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-midea">Midea</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-electrolux">Electrolux</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-consul">Consul</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-philco">PHILCO</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-gree">GREE</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-komeco">Komeco</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-elgin">Elgin</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-springer">Springer</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-hitachi">HITACHI</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-panasonic">Panasonic</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-tcl">TCL</span></div>
+                <div class="brand-item" aria-hidden="true"><span class="brand-logo brand-york">YORK</span></div>
             </div>
         </div>
     </section>
